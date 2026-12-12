@@ -14,7 +14,7 @@ Các frame gối giữa hai người liền kề: **3, 6, 9, 12, 17**. Frame g�
 | STT | GitHub | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ------ | ---- | ----- | ------------ | ------- |
 |   1 | `entity-solo` | ... | ... | ... | 0–3 | Trưởng nhóm |
-|   2 | `nmduc2504` | ... | ... | ... | 3–6 | Giữ guideline |
+|   2 | `nmduc2504` | Nguyễn Minh Đức | 2A202604036 | duchv234@gmail.com | 3–6 | Giữ guideline |
 |   3 | `HoaNguyen1903` | Nguyễn Huy Thiên Hòa | 2A202604035 | `169146101+HoaNguyen1903@users.noreply.github.com` | 6–9 | Giữ sổ ID |
 |   4 | `ptt07042005` | Phạm Trung Thành | 2A202604050 | `353277330+ptt07042005@users.noreply.github.com` | 9–12 | QC |
 |   5 | `letuananhcntt05-star` | Lê Tuấn Anh | 2A202604064 | `353279936+letuananhcntt05-star@users.noreply.github.com` | 12–17 | Kiểm hướng & kích thước |
