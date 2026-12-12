@@ -2,22 +2,29 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: Leaderishome
+- Lớp / Level: L2L3
+- Repo nhóm: `K5-L2L3-DAY26-Leaderishome-SequenceTrackingID` (đổi tên repo theo đúng mẫu trong `SUBMISSION.md` nếu chưa đổi)
 
 ## Thành viên
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
+STT trong bảng này khớp với tên tệp cá nhân `1.json`..`6.json` và khúc frame theo `PHOI_HOP.md`.
+Các frame gối giữa hai người liền kề: **3, 6, 9, 12, 17**. Frame gối trong bản ghép lấy theo người đứng trước.
 
-| STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
-| --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+| STT | GitHub | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
+| --: | ------ | ------ | ---- | ----- | ------------ | ------- |
+|   1 | `entity-solo` | ... | ... | ... | 0–3 | Trưởng nhóm |
+|   2 | `nmduc2504` | ... | ... | ... | 3–6 | Giữ guideline |
+|   3 | `HoaNguyen1903` | ... | ... | ... | 6–9 | Giữ sổ ID |
+|   4 | `ptt07042005` | ... | ... | ... | 9–12 | QC |
+|   5 | `letuananhcntt05-star` | ... | ... | ... | 12–17 | Kiểm hướng & kích thước |
+|   6 | `YuSh1nafk` | ... | ... | ... | 17–24 | Viết báo cáo |
 
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+Ghi chú:
+
+- `YuSh1nafk` đang ở trạng thái **lời mời chưa accept** — cần accept trước khi clone/push.
+- Cột **Họ tên, MSSV, Email vẫn phải điền** trước khi nộp: RUBRIC C2/C4 cần ánh xạ `<số>.json` với MSSV để chấm điểm cá nhân.
+- Nếu nhóm đổi STT/khúc cho phù hợp lịch cá nhân, sửa cả bảng này và tên tệp `1.json`..`6.json` tương ứng.
 
 ## Cá nhân
 
