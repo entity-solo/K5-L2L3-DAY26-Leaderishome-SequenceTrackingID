@@ -28,7 +28,6 @@ Tài liệu này là bản vận hành nội bộ. Chuẩn chấm vẫn theo `GU
 | 5 | `letuananhcntt05-star` | 12–17 | Kiểm hướng & kích thước |
 | 6 | `YuSh1nafk` | 17–24 | Viết báo cáo |
 
-> `YuSh1nafk` đang chờ accept lời mời collaborator. Nếu nhóm đổi STT/khúc, cập nhật cả bảng này và `TEAM.md`.
 
 | STT | Khúc | Vai trò chính | Phase 1 | Phase 2 | Sổ / báo cáo phụ trách |
 | --: | ---- | ------------- | ------- | ------- | ---------------------- |

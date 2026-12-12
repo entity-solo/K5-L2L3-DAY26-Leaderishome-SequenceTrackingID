@@ -214,6 +214,9 @@ def kiem_tra(phase: int, so_nguoi: int):
 
 
 def main():
+    # Console Windows (cp1258, cp1252) không in được hết tiếng Việt nếu không ép UTF-8.
+    for luong in (sys.stdout, sys.stderr):
+        luong.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--phase", type=int, choices=(1, 2), required=True, help="1: trước push Phase 1; 2: trước nộp cuối")
     ap.add_argument("--so-nguoi", type=int, choices=(4, 5, 6), required=True, help="số thành viên trong nhóm (4, 5 hoặc 6)")

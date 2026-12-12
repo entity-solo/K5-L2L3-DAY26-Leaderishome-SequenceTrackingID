@@ -14,6 +14,7 @@ import argparse
 import csv
 import json
 import math
+import sys
 import zipfile
 from pathlib import Path
 
@@ -182,6 +183,9 @@ def ghep(docs, chia, track):
 
 
 def main():
+    # Console Windows (cp1258, cp1252) không in được hết tiếng Việt nếu không ép UTF-8.
+    for luong in (sys.stdout, sys.stderr):
+        luong.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("tep", nargs="+")
     ap.add_argument("--goc", required=True, help="tệp backup gốc của nhóm (chưa có khối)")

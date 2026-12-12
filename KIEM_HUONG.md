@@ -29,3 +29,4 @@ Tiêu chí: kích thước lệch quá 15% hoặc hướng lệch quá 15° so v
 | 1 | 12 | 4–5 | `Pedestrian` (x=32,1, y=−3,8) | dài 0,72 / 0,90 m | đạt (1°) | Chưa |
 | 1 | 12 | 4–5 | `Pedestrian` (x=32,3, y=−5,2) | dài 0,62 / 0,90 m | đạt (1°) | Chưa |
 | 1 | 12 | 4–5 | `Pedestrian` (x=32,4, y=−4,6) | dài 0,62 / 0,90 m | đạt (1°) | Chưa |
+| 1 | 17 | 5–6 | cả 11 vật ghép cặp được (theo `khac_biet_p1.csv`) | đạt | đạt | Không cần |
