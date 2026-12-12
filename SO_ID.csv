@@ -1,1 +1,16 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Pedestrian,Pedestrian ben phai (f6: x=14.0m y=-5.0m),0,24,1
+2,Pedestrian,Pedestrian ben phai (f6: x=13.9m y=-6.0m),0,24,1
+3,Pedestrian,Pedestrian ben phai (f6: x=13.8m y=-6.9m),0,24,1
+4,Pedestrian,Pedestrian ben phai (f6: x=13.9m y=-7.4m),0,9,1
+5,Pedestrian,Pedestrian ben phai (f6: x=13.3m y=-8.3m),0,9,1
+6,Pedestrian,Pedestrian ben phai (f6: x=21.4m y=-9.1m),0,24,1
+7,Pedestrian,Pedestrian ben phai (f6: x=34.1m y=-5.3m),0,24,1
+8,Pedestrian,Pedestrian ben phai (f6: x=34.3m y=-4.5m),0,24,1
+9,Pedestrian,Pedestrian ben phai (f6: x=33.9m y=-3.8m),0,24,1
+10,Car,Car ben trai (f6: x=15.7m y=6.1m),0,24,1
+11,Car,Car ben trai (f6: x=23.8m y=6.2m),0,24,1
+12,Pedestrian,Pedestrian ben trai (f6: x=22.3m y=8.6m),0,20,1
+13,Pedestrian,Pedestrian ben trai (f6: x=22.4m y=8.0m),0,20,1
+14,Cyclist,Cyclist ben trai (f6: x=23.4m y=4.1m),0,24,1
+15,Van,Van ben trai (f6: x=35.8m y=3.5m),0,24,1
