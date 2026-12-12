@@ -15,7 +15,7 @@ Các frame gối giữa hai người liền kề: **3, 6, 9, 12, 17**. Frame g�
 | --: | ------ | ------ | ---- | ----- | ------------ | ------- |
 |   1 | `entity-solo` | ... | ... | ... | 0–3 | Trưởng nhóm |
 |   2 | `nmduc2504` | ... | ... | ... | 3–6 | Giữ guideline |
-|   3 | `HoaNguyen1903` | ... | ... | ... | 6–9 | Giữ sổ ID |
+|   3 | `HoaNguyen1903` | Nguyễn Huy Thiên Hòa | 2A202604035 | `169146101+HoaNguyen1903@users.noreply.github.com` | 6–9 | Giữ sổ ID |
 |   4 | `ptt07042005` | ... | ... | ... | 9–12 | QC |
 |   5 | `letuananhcntt05-star` | ... | ... | ... | 12–17 | Kiểm hướng & kích thước |
 |   6 | `YuSh1nafk` | ... | ... | ... | 17–24 | Viết báo cáo |
