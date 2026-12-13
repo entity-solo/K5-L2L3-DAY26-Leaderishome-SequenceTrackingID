@@ -14,3 +14,7 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 13,Pedestrian,Pedestrian ben trai (f6: x=22.4m y=8.0m),0,20,1
 14,Cyclist,Cyclist ben trai (f6: x=23.4m y=4.1m),0,24,1
 15,Van,Van ben trai (f6: x=35.8m y=3.5m),0,24,1
+16,Car,Car Mercedes SLK den do ben trai (f10: x=31.8m y=6.3m),10,12,4
+17,Car,Car hatchback toi mau do ben trai sau SLK (f10: x=40.0m y=6.5m),10,10,4
+18,Pedestrian,Pedestrian ao trang xanh xa ben via he trai (f10: x=45.3m y=8.6m),10,12,4
+19,Pedestrian,Pedestrian ao trang xam xa ben via he trai (f10: x=46.2m y=9.4m),10,12,4

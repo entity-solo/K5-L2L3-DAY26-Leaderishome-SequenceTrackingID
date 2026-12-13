@@ -34,7 +34,7 @@ Mỗi thành viên tạo một báo cáo riêng trong `report/team/` với tên 
 
 - **STT & khúc phụ trách:** STT 4 — Khúc frame 9–12 (gối frame 9 với STT 3, gối frame 12 với STT 5)
 - **Vai trò & phần việc cụ thể:** QC — kiểm chéo khúc của STT 5 (frame 12–17), tổng hợp và theo dõi trạng thái sửa lỗi toàn nhóm trong `KIEM_CHEO.md`; gán cuboid Phase 1 và tracking/`gid` Phase 2 cho khúc 9–12.
-- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p1/4.json`, `KIEM_CHEO.md` (tệp Phase 2 `nop_bai/p2/4.json` và `goc/4.json` chưa có).
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p1/4.json`, `nop_bai/p2/goc/4.json`, `nop_bai/p2/4.json`, `KIEM_CHEO.md`, `SO_ID.csv` (`gid 16–19`), `report/team/2A202604050_PhamTrungThanh.md`.
 
 ### Nguyễn Thế Tùng-2A202603320
 
